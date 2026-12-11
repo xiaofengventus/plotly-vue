@@ -1,0 +1,39 @@
+{
+  "name": "@local/vue-plotly",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/vue-plotly.umd.cjs",
+  "module": "./dist/vue-plotly.js",
+  "exports": {
+    ".": {
+      "import": "./dist/vue-plotly.js",
+      "require": "./dist/vue-plotly.umd.cjs"
+    },
+    "./style.css": "./dist/vue-plotly.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:unit": "vitest"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "dependencies": {
+    "plotly.js-dist-min": "^2.35.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vue/test-utils": "^2.5.0",
+    "jsdom": "^30.0.1",
+    "vite": "^8.2.2",
+    "vitest": "^4.1.11",
+    "vue": "^3.5.42"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.12.0"
+  }
+}
